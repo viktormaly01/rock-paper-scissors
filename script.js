@@ -9,5 +9,12 @@ function getComputerChoice(){
         return "scissors"
     }
 }
-
 console.log(getComputerChoice())
+
+
+function getHumanChoice(){
+   const userChoice = prompt("What is your choice")
+   
+   return userChoice 
+}
+console.log(getHumanChoice())
